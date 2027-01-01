@@ -1,0 +1,42 @@
+# Meridian
+
+**A study companion for Next Toppers courses across classes.**
+
+Meridian helps you track lectures and notes, organize backlogs, and plan study sessions. Class 11 has the most complete chapter mapping. Other classes may need manual chapter corrections.
+
+## Explore the extension
+
+| Area | What you can do |
+| --- | --- |
+| Dashboard | See separate remaining percentages for lectures and notes |
+| Lecture overlay | Track recorded playback, mark notes done and complete lectures |
+| Backlogs | Browse pending work by subject and chapter |
+| Study Autopilot | Review recommendations and edit study sessions |
+| Timetable | Upload timetable and weekly planner images for review |
+| Reminders | View class countdowns and use Join, Snooze or Dismiss |
+
+## Install in Chrome
+
+1. Download this repository using **Code → Download ZIP**.
+2. Extract the ZIP to a folder on your computer.
+3. Open `chrome://extensions` in Chrome.
+4. Turn on **Developer mode**.
+5. Select **Load unpacked**.
+6. Choose the extracted folder containing `manifest.json`.
+7. Pin Meridian from the extensions menu and open a Next Toppers course.
+
+If you replace the files later, select **Reload** on the extensions page and refresh your course tab.
+
+## Import a timetable
+
+1. Open **Timetable** in Meridian.
+2. Upload the timetable image and weekly planner image.
+3. Select **Analyse & sync**.
+4. Review the dates, times and chapter names.
+5. Select **Save upcoming lectures**.
+
+Images are processed locally. Clear original PNGs work best.
+
+## Video controls
+
+Open a recorded lecture to see its Meridian overlay. Use the player controls to play, pause and seek. Keyboard shortcuts depend on the video player and browser.
