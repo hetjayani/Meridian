@@ -40,3 +40,7 @@ Images are processed locally. Clear original PNGs work best.
 ## Video controls
 
 Open a recorded lecture to see its Meridian overlay. Use the player controls to play, pause and seek. Keyboard shortcuts depend on the video player and browser.
+
+## License
+
+[MIT License](LICENSE). Third-party components retain their respective licenses.
