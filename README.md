@@ -18,9 +18,6 @@ Screenshots use sample study data.
 
 ![Meridian extension popup](screenshots/popup.png)
 
-### Light mode
-
-![Meridian dashboard in light mode](screenshots/light.png)
 
 <details>
 <summary>More dashboard sizes</summary>
