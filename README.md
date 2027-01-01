@@ -1,8 +1,39 @@
 # Meridian
 
-**A study companion for Next Toppers courses across classes.**
+**A study companion for Next Toppers Class 11 and Class 12 courses.**
 
-Meridian helps you track lectures and notes, organize backlogs, and plan study sessions. Class 11 has the most complete chapter mapping. Other classes may need manual chapter corrections.
+Meridian helps you track lectures and notes, organize backlogs, and plan study sessions. Class 11 has the most complete chapter mapping. Class 12 may need manual chapter corrections.
+
+## Screenshots
+
+Screenshots use sample study data.
+
+### Dashboard
+
+![Meridian dashboard in dark mode](screenshots/dashboard-1440.png)
+
+### Backlogs and quick access
+
+![Subject backlog cards](screenshots/backlogs.png)
+
+![Meridian extension popup](screenshots/popup.png)
+
+### Light mode
+
+![Meridian dashboard in light mode](screenshots/light.png)
+
+<details>
+<summary>More dashboard sizes</summary>
+
+#### 1366 px
+
+![Dashboard at 1366 pixels](screenshots/dashboard-1366.png)
+
+#### 1920 px
+
+![Dashboard at 1920 pixels](screenshots/dashboard-1920.png)
+
+</details>
 
 ## Explore the extension
 
