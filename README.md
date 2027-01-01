@@ -1,8 +1,8 @@
 # Meridian
 
-Meridian is designed exclusively for Next Toppers Class 11 courses. It does not support other learning platforms.
+Meridian is intended exclusively for Next Toppers courses across classes. Class 11 currently has the most complete chapter mapping. Other classes may require manual chapter corrections.
 
-A Chrome extension for Class 11 study tracking with lecture progress, notes, smart reminders and Study Autopilot.
+A Chrome extension for Next Toppers study tracking with lecture progress, notes, smart reminders and Study Autopilot.
 
 ## Features
 
